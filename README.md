@@ -48,10 +48,10 @@ Frontend: Jinja2 Templates, HTML5, CSS3, JavaScript
 
 
 🔧 Installation & Setup:
-1. Clone the repository: git clone https://github.com/Ga-lib/E-Pharmacy-Web-Application-.git
-cd Medlife2
+1. Clone the repository: git clone https://github.com/Ga-lib/E-Pharmacy-Web-Application.git
+cd E-Pharmacy-Web-Application/Medlife2/EPharmacy
 2. Set up Virtual Environment: python -m venv venv
-source venv/bin/scripts/activate  # On Windows: venv\Scripts\activate
+source venv/bin/activate  # On Windows: venv\Scripts\activate
 3. Install Dependencies: pip install -r requirements.txt
 4. Database Configuration: Import medlife2.sql into your MySQL server.
 Update the SQLALCHEMY_DATABASE_URI in app.py with your credentials.
